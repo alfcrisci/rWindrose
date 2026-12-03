@@ -1,3 +1,5 @@
+# rWindrose <img src="man/figures/logo.png" align="right" height="139" alt="rWindrose logo" />
+
 rWindrose
 ========
 [![DOI](https://zenodo.org/badge/71985029.svg)](https://zenodo.org/badge/latestdoi/71985029)
